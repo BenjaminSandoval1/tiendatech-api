@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: tiendatech-api
+  datasource:
+    url: jdbc:mysql://localhost:3306/tiendatech?useSSL=false&serverTimezone=America/Santiago&allowPublicKeyRetrieval=true
+    username: root
+    password: ""
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+server:
+  port: 8080
+
+jwt:
+  secret: TiendaTechSecretKey2026SuperSegura
+  expiration: 86400000
+
+springdoc:
+  enable-hateoas: false
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.tiendatech: DEBUG
+    org.springframework.security: INFO
